@@ -100,8 +100,6 @@ const getPuter = (): typeof window.puter | null =>
     typeof window !== "undefined" && window.puter ? window.puter : null;
 
 export const usePuterStore = create<PuterStore>((set, get) => {
-
-
     const setError = (msg: string) => {
         set({
             error: msg,
@@ -352,7 +350,7 @@ export const usePuterStore = create<PuterStore>((set, get) => {
                     ],
                 },
             ],
-            { model: "claude-sonnet-4" }
+            { model: "{ model: claude-sonnet-4-5" }
         ) as Promise<AIResponse | undefined>;
     };
 
